@@ -14,7 +14,7 @@ This service provides individual guidance to help you make steady progress towar
 ### What's Included?
 
 - **Personalized Learning Plan:** Assess your current level, learning needs, goals, and available time to develop a realistic and achievable study plan.
-- **Weekly One-to-One Online Sessions:** Meet online once a week to review your progress, discuss challenges, and receive personalized learning guidance.
+- **Weekly One-to-One Online Sessions:** Meet online one or two a week to review your progress, discuss challenges, and receive personalized learning guidance.
 - **Speaking Practice and Role-Playing:** Practise real-life conversations through role-playing activities, including everyday situations, workplace communication, and other scenarios relevant to your goals.
 - **Questions and Problem-Solving:** Ask questions about your learning difficulties, clarify confusing points, and get practical advice on how to overcome challenges.
 - **Progress Tracking:** Review your completed tasks, monitor your progress, and identify areas that need more attention.
